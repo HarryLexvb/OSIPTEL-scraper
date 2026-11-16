@@ -2,6 +2,8 @@
 import asyncio
 from camoufox import AsyncCamoufox
 
+import utils.transport
+import utils.session
 async def download():
     print("Descargando base de datos GeoIP...")
     await AsyncCamoufox.download_geoip()
