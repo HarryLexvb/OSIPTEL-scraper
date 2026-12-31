@@ -1,0 +1,26 @@
+{
+  "exit_code": 1,
+  "csv_exported": true,
+  "this_session": {
+    "stop_reason": "completed",
+    "attempts": 3,
+    "success": 1,
+    "empty": 1,
+    "failed": 1,
+    "incomplete": 0,
+    "lines": 3,
+    "not_started": 0
+  },
+  "whole_run": {
+    "documents": {
+      "pending": 0,
+      "success": 1,
+      "empty": 1,
+      "incomplete": 0,
+      "failed": 1
+    },
+    "lines": 3,
+    "attempts": 3,
+    "estimated_traffic_mb": 1.61
+  }
+}

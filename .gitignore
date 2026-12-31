@@ -1,0 +1,35 @@
+# Python and tools
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# .vscode/ is deliberately NOT ignored: a planted task must show up in git status
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Operational data: inputs, results, state and logs
+osiptel_output/
+rucs/*
+!rucs/README.md
+*.csv
+!examples/**/*.csv
+*.xlsx
+*.xls
+*.db
+*.db-wal
+*.db-shm
+*.log
+run.lock
+*.zip

@@ -1,0 +1,4 @@
+﻿ruc,status,line_count,attempts,error_code,updated_at
+20000000001,success,3,1,,2026-12-26T18:41:07+00:00
+20000000002,empty,0,1,,2026-12-26T18:41:09+00:00
+20000000003,failed,,1,timeout,2026-12-26T18:41:11+00:00
