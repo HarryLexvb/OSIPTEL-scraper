@@ -46,20 +46,20 @@ The screenshots show the CLI in PowerShell. Help, status, and export screens dis
 
 ### Command overview
 
-![OSIPTEL Scraper CLI command overview in PowerShell](https://github.com/user-attachments/assets/0a2afc50-11e6-4dba-8db8-df8357845dd0)
+![OSIPTEL Scraper CLI command overview in PowerShell](https://github.com/user-attachments/assets/1e02327b-4e6d-4eaf-83ee-08be87ab64c0)
 
 ### Simulated run
 
-![Simulated OSIPTEL Scraper CLI run with synthetic responses](https://github.com/user-attachments/assets/18af1a25-a4da-4350-b130-66bbc588ca3f)
+![Simulated OSIPTEL Scraper CLI run with synthetic responses](https://github.com/user-attachments/assets/b5648b40-6a51-4dd4-894f-59c6f65e4175)
 
 ### Status and export
 
-![OSIPTEL Scraper status and CSV export commands in PowerShell](https://github.com/user-attachments/assets/89c0a635-3032-419b-8ba7-0704ceaecc23)
+![OSIPTEL Scraper status and CSV export commands in PowerShell](https://github.com/user-attachments/assets/3cbc2c4f-6391-4274-9a5c-4670eda7a84b)
 
 <details>
   <summary>Show the full run command options</summary>
 
-  ![Full OSIPTEL Scraper run command help in PowerShell](https://github.com/user-attachments/assets/f489af34-e096-405c-8c0e-18931704faf0)
+  ![Full OSIPTEL Scraper run command help in PowerShell](https://github.com/user-attachments/assets/33844edf-46ee-46ca-b791-46e77d9542f7)
 </details>
 
 See the [visual showcase](docs/SHOWCASE.md) for additional captions and verification details. Screenshots are hosted as GitHub Attachments rather than committed to the repository, following the approach used in the [Rubik's Cube visual showcase](https://github.com/HarryLexvb/rubiks-cube-opengl/blob/main/docs/SHOWCASE.md).
